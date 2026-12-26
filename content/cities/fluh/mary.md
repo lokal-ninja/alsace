@@ -1,5 +1,5 @@
 ---
 title: "Mary"
-url: /hofstetten-fluh/mary/
+url: /fluh/mary/
 shop: coiffeur
 ---

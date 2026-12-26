@@ -1,5 +1,5 @@
 ---
 title: "Jardiland"
 url: /geispolsheim/jardiland/
-shop: fleuriste
+shop: centre de jardinage
 ---
